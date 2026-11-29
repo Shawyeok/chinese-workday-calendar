@@ -10,6 +10,10 @@ java {
     targetCompatibility = JavaVersion.VERSION_1_8
 }
 
+repositories {
+    mavenCentral()
+}
+
 dependencies {
     testImplementation('org.junit.jupiter:junit-jupiter-api:5.11.4')
     testImplementation('org.junit.jupiter:junit-jupiter-params:5.11.4')

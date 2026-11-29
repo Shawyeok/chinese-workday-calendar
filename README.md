@@ -16,7 +16,7 @@ Chinese Workday Calendar is a Java library that provides functionality to determ
 
 ```groovy
 dependencies {
-    implementation 'io.github.shawyeok:chinese-workday-calendar:2026.0.0'
+    implementation 'io.github.shawyeok:chinese-workday-calendar:2027.0.0'
 }
 ```
 
@@ -26,7 +26,7 @@ dependencies {
 <dependency>
     <groupId>io.github.shawyeok</groupId>
     <artifactId>chinese-workday-calendar</artifactId>
-    <version>2026.0.0</version>
+    <version>2027.0.0</version>
 </dependency>
 ```
 
@@ -75,7 +75,13 @@ calendar.nextWorkday(LocalDate.now());
 ```
 
 关于组件版本号的说明:
-- `2025.x.y`表示2025年的节假日数据已经包含在组件中，不需要访问远程地址。
+- `2027.x.y`表示2027年的节假日数据已经包含在组件中，不需要访问远程地址。
+
+### 2027 年节假日数据
+
+`2027.0.0` 内置截至 2027 年的工作日历。2027 年数据依据[国务院办公厅通知][2027-notice]，并与 `chinesecalendar==1.12.1` 的全年 365 天逐日核对一致。
+
+[2027-notice]: https://www.gov.cn/zhengce/content/202611/content_7085101.htm
 
 ## Chart
 
